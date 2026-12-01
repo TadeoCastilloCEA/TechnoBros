@@ -1,0 +1,12 @@
+<DOCTYPE html>
+<(html lang = "es")>
+<head>
+<Meta charset="UTF-8">
+<H1> Benvenido a la pagina de sistemas </h1>
+<h2> de Technobros </h2>
+<p> somos un equipo de estudiantes del colegio enriquer arreguin del 5to semestre
+<P>  Andy es la mente del equipo, Tadeo es el trabajador y fabricio es el jefe,
+<button type="button" "onclick="> registrarse </button>
+>button type = "button" "onclick=" "> iniciar-sesion </button>
+</body>
+</html>
