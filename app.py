@@ -27,10 +27,13 @@ def guardar():
         # 1. Obtención de datos del formulario HTML
         nombre_completo = request.form.get('nombre_completo')
         correo_electronico = request.form.get('correo_electronico')
-        edad_texto = request.form.get('edad')
-        motivo_visita = request.form.get('motivo_visita')
-        acepta_reglamento_valor = request.form.get('acepta_reglamento')
+        fecha_de_nacimiento = request.form.get('fecha_de_nacimiento')
+        telefono = request.form.get('telefono')
+        metodo_de_pago = request.form.get('metodo_de_pago')
+       preferencia_de_compras = request.form.get('preferencia_de_compras')
+       contraseña = request.form.get('contraseña')
 
+       ')
         # 2. Conversión explícita de tipos de datos (Casting)
         # Convertir la edad enviada como texto a número entero
         edad_entero = int(edad_texto)
